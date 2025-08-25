@@ -537,12 +537,7 @@ copies or substantial portions of the Software.
   <strong>🚀 Built with ❤️ for developers who dream big</strong>
 </p>
 
-<p align-center">
-  <img src="https://img.shields.io/github/stars/codemind/codemind?style=social" alt="GitHub stars">
-  <img src="https://img.shields.io/github/forks/codemind/codemind?style=social" alt="GitHub forks">
-  <img src="https://img.shields.io/github/watchers/codemind/codemind?style=social" alt="GitHub watchers">
-</p>
 
 ---
 
-**Made with 🧠 by the CodeMind Team**
+**Made with 🧠 by the Shashank**
