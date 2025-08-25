@@ -525,11 +525,7 @@ copies or substantial portions of the Software.
 - 💡 **Feature Requests**: Create a feature request issue
 - 💬 **Discussions**: Join our community discussions
 
-### **Contact Information**
-- **Email**: contact@codemind.ai
-- **Website**: https://codemind.ai
-- **GitHub**: https://github.com/codemind/codemind
-- **Twitter**: @CodeMindAI
+
 
 ---
 
